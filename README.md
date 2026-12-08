@@ -122,6 +122,16 @@ marketing_campaign_intelligence/
 9. Create interactive visualizations.
 10. Generate predictions and download CSV/PDF reports.
 
+## Technologies Used
+
+- Python
+- Streamlit
+- Pandas
+- NumPy
+- Scikit-learn
+- Plotly
+- ReportLab
+
 ## Installation and Execution
 
 ### Prerequisites
