@@ -1,5 +1,9 @@
 # Analytix AI – Intelligent Data Analytics & Machine Learning Platform
 
+![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-Framework-FF4B4B?logo=streamlit&logoColor=white)
+
+
 An interactive, general-purpose Data Analytics and Machine Learning application built using Python and Streamlit. Analytix AI allows users to upload datasets, perform automated data analysis, train machine learning models, generate AI-powered insights, and download analytical reports.
 
 ## Project Overview
